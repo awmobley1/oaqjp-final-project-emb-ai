@@ -1,3 +1,4 @@
+# Final project
 # Emotion Detection AI Web Application
 
 This repository contains the static assets and templates for the Emotion Detection AI web application built with Flask and IBM Watson AI services.
